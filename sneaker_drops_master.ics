@@ -1,0 +1,2265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sneaker Reseller Calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250120T150000Z
+DTEND:20250120T160000Z
+SUMMARY:Release – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate'
+DESCRIPTION:Retail: $170\nResale est.: $500+\nWhere: Nike SNKRS, TravisScott.com
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250113T150000Z
+DTEND:20250113T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (SNKRS)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250118T150000Z
+DTEND:20250118T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (SNKRS)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250113T150000Z
+DTEND:20250113T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250118T150000Z
+DTEND:20250118T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250113T150000Z
+DTEND:20250113T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (END.)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250118T150000Z
+DTEND:20250118T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (END.)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250113T150000Z
+DTEND:20250113T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (SNS)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250118T150000Z
+DTEND:20250118T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (SNS)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250113T150000Z
+DTEND:20250113T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Footpatrol)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250118T150000Z
+DTEND:20250118T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Footpatrol)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250113T150000Z
+DTEND:20250113T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Slam Jam)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250118T150000Z
+DTEND:20250118T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Slam Jam)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250113T150000Z
+DTEND:20250113T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Offspring)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250118T150000Z
+DTEND:20250118T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Offspring)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250113T150000Z
+DTEND:20250113T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Boutiques)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Zoom_Field_Jaxx_'Light_Chocolate'_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250118T150000Z
+DTEND:20250118T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' (Boutiques)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Zoom Field Jaxx 'Light Chocolate' on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250517T130000Z
+DTEND:20250517T140000Z
+SUMMARY:Release – Air Jordan 3 'Seoul 2.0'
+DESCRIPTION:Retail: $200\nResale est.: $400+\nWhere: Nike SNKRS, Kasina\nNotes: Early US access rumored a week prior.
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250510T130000Z
+DTEND:20250510T140000Z
+SUMMARY:Raffle Opens – Air Jordan 3 'Seoul 2.0' (SNKRS)
+DESCRIPTION:Raffle opens for Air Jordan 3 'Seoul 2.0' on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250515T130000Z
+DTEND:20250515T140000Z
+SUMMARY:Raffle Closes – Air Jordan 3 'Seoul 2.0' (SNKRS)
+DESCRIPTION:Raffle closes for Air Jordan 3 'Seoul 2.0' on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250510T130000Z
+DTEND:20250510T140000Z
+SUMMARY:Raffle Opens – Air Jordan 3 'Seoul 2.0' (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Air Jordan 3 'Seoul 2.0' on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250515T130000Z
+DTEND:20250515T140000Z
+SUMMARY:Raffle Closes – Air Jordan 3 'Seoul 2.0' (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Air Jordan 3 'Seoul 2.0' on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250510T130000Z
+DTEND:20250510T140000Z
+SUMMARY:Raffle Opens – Air Jordan 3 'Seoul 2.0' (END.)
+DESCRIPTION:Raffle opens for Air Jordan 3 'Seoul 2.0' on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250515T130000Z
+DTEND:20250515T140000Z
+SUMMARY:Raffle Closes – Air Jordan 3 'Seoul 2.0' (END.)
+DESCRIPTION:Raffle closes for Air Jordan 3 'Seoul 2.0' on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250510T130000Z
+DTEND:20250510T140000Z
+SUMMARY:Raffle Opens – Air Jordan 3 'Seoul 2.0' (SNS)
+DESCRIPTION:Raffle opens for Air Jordan 3 'Seoul 2.0' on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250515T130000Z
+DTEND:20250515T140000Z
+SUMMARY:Raffle Closes – Air Jordan 3 'Seoul 2.0' (SNS)
+DESCRIPTION:Raffle closes for Air Jordan 3 'Seoul 2.0' on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250510T130000Z
+DTEND:20250510T140000Z
+SUMMARY:Raffle Opens – Air Jordan 3 'Seoul 2.0' (Footpatrol)
+DESCRIPTION:Raffle opens for Air Jordan 3 'Seoul 2.0' on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250515T130000Z
+DTEND:20250515T140000Z
+SUMMARY:Raffle Closes – Air Jordan 3 'Seoul 2.0' (Footpatrol)
+DESCRIPTION:Raffle closes for Air Jordan 3 'Seoul 2.0' on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250510T130000Z
+DTEND:20250510T140000Z
+SUMMARY:Raffle Opens – Air Jordan 3 'Seoul 2.0' (Slam Jam)
+DESCRIPTION:Raffle opens for Air Jordan 3 'Seoul 2.0' on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250515T130000Z
+DTEND:20250515T140000Z
+SUMMARY:Raffle Closes – Air Jordan 3 'Seoul 2.0' (Slam Jam)
+DESCRIPTION:Raffle closes for Air Jordan 3 'Seoul 2.0' on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250510T130000Z
+DTEND:20250510T140000Z
+SUMMARY:Raffle Opens – Air Jordan 3 'Seoul 2.0' (Offspring)
+DESCRIPTION:Raffle opens for Air Jordan 3 'Seoul 2.0' on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250515T130000Z
+DTEND:20250515T140000Z
+SUMMARY:Raffle Closes – Air Jordan 3 'Seoul 2.0' (Offspring)
+DESCRIPTION:Raffle closes for Air Jordan 3 'Seoul 2.0' on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250510T130000Z
+DTEND:20250510T140000Z
+SUMMARY:Raffle Opens – Air Jordan 3 'Seoul 2.0' (Boutiques)
+DESCRIPTION:Raffle opens for Air Jordan 3 'Seoul 2.0' on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_3_'Seoul_2.0'_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250515T130000Z
+DTEND:20250515T140000Z
+SUMMARY:Raffle Closes – Air Jordan 3 'Seoul 2.0' (Boutiques)
+DESCRIPTION:Raffle closes for Air Jordan 3 'Seoul 2.0' on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250415T100000Z
+DTEND:20250415T110000Z
+SUMMARY:Release – Travis Scott x Nike Air Max 1 'Reverse Mocha'
+DESCRIPTION:Retail: $170\nResale est.: $600–$800\nWhere: Nike SNKRS, TravisScott.com
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250408T100000Z
+DTEND:20250408T110000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Air Max 1 'Reverse Mocha' (SNKRS)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Air Max 1 'Reverse Mocha' on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250413T100000Z
+DTEND:20250413T110000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Air Max 1 'Reverse Mocha' (SNKRS)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Air Max 1 'Reverse Mocha' on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250408T100000Z
+DTEND:20250408T110000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250413T100000Z
+DTEND:20250413T110000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250408T100000Z
+DTEND:20250408T110000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Air Max 1 'Reverse Mocha' (END.)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Air Max 1 'Reverse Mocha' on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250413T100000Z
+DTEND:20250413T110000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Air Max 1 'Reverse Mocha' (END.)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Air Max 1 'Reverse Mocha' on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250408T100000Z
+DTEND:20250408T110000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Air Max 1 'Reverse Mocha' (SNS)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Air Max 1 'Reverse Mocha' on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250413T100000Z
+DTEND:20250413T110000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Air Max 1 'Reverse Mocha' (SNS)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Air Max 1 'Reverse Mocha' on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250408T100000Z
+DTEND:20250408T110000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Footpatrol)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250413T100000Z
+DTEND:20250413T110000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Footpatrol)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250408T100000Z
+DTEND:20250408T110000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Slam Jam)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250413T100000Z
+DTEND:20250413T110000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Slam Jam)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250408T100000Z
+DTEND:20250408T110000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Offspring)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250413T100000Z
+DTEND:20250413T110000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Offspring)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250408T100000Z
+DTEND:20250408T110000Z
+SUMMARY:Raffle Opens – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Boutiques)
+DESCRIPTION:Raffle opens for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Nike_Air_Max_1_'Reverse_Mocha'_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250413T100000Z
+DTEND:20250413T110000Z
+SUMMARY:Raffle Closes – Travis Scott x Nike Air Max 1 'Reverse Mocha' (Boutiques)
+DESCRIPTION:Raffle closes for Travis Scott x Nike Air Max 1 'Reverse Mocha' on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250901T150000Z
+DTEND:20250901T160000Z
+SUMMARY:Release – Tom Sachs x NikeCraft Mars Yard 3.0
+DESCRIPTION:Retail: $250\nResale est.: $800+\nWhere: Nike SNKRS, select retailers\nNotes: Timing/stock TBD.
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250825T150000Z
+DTEND:20250825T160000Z
+SUMMARY:Raffle Opens – Tom Sachs x NikeCraft Mars Yard 3.0 (SNKRS)
+DESCRIPTION:Raffle opens for Tom Sachs x NikeCraft Mars Yard 3.0 on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Closes – Tom Sachs x NikeCraft Mars Yard 3.0 (SNKRS)
+DESCRIPTION:Raffle closes for Tom Sachs x NikeCraft Mars Yard 3.0 on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250825T150000Z
+DTEND:20250825T160000Z
+SUMMARY:Raffle Opens – Tom Sachs x NikeCraft Mars Yard 3.0 (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Tom Sachs x NikeCraft Mars Yard 3.0 on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Closes – Tom Sachs x NikeCraft Mars Yard 3.0 (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Tom Sachs x NikeCraft Mars Yard 3.0 on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250825T150000Z
+DTEND:20250825T160000Z
+SUMMARY:Raffle Opens – Tom Sachs x NikeCraft Mars Yard 3.0 (END.)
+DESCRIPTION:Raffle opens for Tom Sachs x NikeCraft Mars Yard 3.0 on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Closes – Tom Sachs x NikeCraft Mars Yard 3.0 (END.)
+DESCRIPTION:Raffle closes for Tom Sachs x NikeCraft Mars Yard 3.0 on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250825T150000Z
+DTEND:20250825T160000Z
+SUMMARY:Raffle Opens – Tom Sachs x NikeCraft Mars Yard 3.0 (SNS)
+DESCRIPTION:Raffle opens for Tom Sachs x NikeCraft Mars Yard 3.0 on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Closes – Tom Sachs x NikeCraft Mars Yard 3.0 (SNS)
+DESCRIPTION:Raffle closes for Tom Sachs x NikeCraft Mars Yard 3.0 on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250825T150000Z
+DTEND:20250825T160000Z
+SUMMARY:Raffle Opens – Tom Sachs x NikeCraft Mars Yard 3.0 (Footpatrol)
+DESCRIPTION:Raffle opens for Tom Sachs x NikeCraft Mars Yard 3.0 on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Closes – Tom Sachs x NikeCraft Mars Yard 3.0 (Footpatrol)
+DESCRIPTION:Raffle closes for Tom Sachs x NikeCraft Mars Yard 3.0 on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250825T150000Z
+DTEND:20250825T160000Z
+SUMMARY:Raffle Opens – Tom Sachs x NikeCraft Mars Yard 3.0 (Slam Jam)
+DESCRIPTION:Raffle opens for Tom Sachs x NikeCraft Mars Yard 3.0 on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Closes – Tom Sachs x NikeCraft Mars Yard 3.0 (Slam Jam)
+DESCRIPTION:Raffle closes for Tom Sachs x NikeCraft Mars Yard 3.0 on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250825T150000Z
+DTEND:20250825T160000Z
+SUMMARY:Raffle Opens – Tom Sachs x NikeCraft Mars Yard 3.0 (Offspring)
+DESCRIPTION:Raffle opens for Tom Sachs x NikeCraft Mars Yard 3.0 on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Closes – Tom Sachs x NikeCraft Mars Yard 3.0 (Offspring)
+DESCRIPTION:Raffle closes for Tom Sachs x NikeCraft Mars Yard 3.0 on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250825T150000Z
+DTEND:20250825T160000Z
+SUMMARY:Raffle Opens – Tom Sachs x NikeCraft Mars Yard 3.0 (Boutiques)
+DESCRIPTION:Raffle opens for Tom Sachs x NikeCraft Mars Yard 3.0 on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Tom_Sachs_x_NikeCraft_Mars_Yard_3.0_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Closes – Tom Sachs x NikeCraft Mars Yard 3.0 (Boutiques)
+DESCRIPTION:Raffle closes for Tom Sachs x NikeCraft Mars Yard 3.0 on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251101T140000Z
+DTEND:20251101T150000Z
+SUMMARY:Release – Air Jordan 1 Low 'Chicago'
+DESCRIPTION:Retail: $140\nResale est.: High (TBD)\nWhere: Nike SNKRS, Footsites\nNotes: Date TBD; placeholder.
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251025T140000Z
+DTEND:20251025T150000Z
+SUMMARY:Raffle Opens – Air Jordan 1 Low 'Chicago' (SNKRS)
+DESCRIPTION:Raffle opens for Air Jordan 1 Low 'Chicago' on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:Raffle Closes – Air Jordan 1 Low 'Chicago' (SNKRS)
+DESCRIPTION:Raffle closes for Air Jordan 1 Low 'Chicago' on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251025T140000Z
+DTEND:20251025T150000Z
+SUMMARY:Raffle Opens – Air Jordan 1 Low 'Chicago' (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Air Jordan 1 Low 'Chicago' on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:Raffle Closes – Air Jordan 1 Low 'Chicago' (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Air Jordan 1 Low 'Chicago' on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251025T140000Z
+DTEND:20251025T150000Z
+SUMMARY:Raffle Opens – Air Jordan 1 Low 'Chicago' (END.)
+DESCRIPTION:Raffle opens for Air Jordan 1 Low 'Chicago' on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:Raffle Closes – Air Jordan 1 Low 'Chicago' (END.)
+DESCRIPTION:Raffle closes for Air Jordan 1 Low 'Chicago' on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251025T140000Z
+DTEND:20251025T150000Z
+SUMMARY:Raffle Opens – Air Jordan 1 Low 'Chicago' (SNS)
+DESCRIPTION:Raffle opens for Air Jordan 1 Low 'Chicago' on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:Raffle Closes – Air Jordan 1 Low 'Chicago' (SNS)
+DESCRIPTION:Raffle closes for Air Jordan 1 Low 'Chicago' on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251025T140000Z
+DTEND:20251025T150000Z
+SUMMARY:Raffle Opens – Air Jordan 1 Low 'Chicago' (Footpatrol)
+DESCRIPTION:Raffle opens for Air Jordan 1 Low 'Chicago' on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:Raffle Closes – Air Jordan 1 Low 'Chicago' (Footpatrol)
+DESCRIPTION:Raffle closes for Air Jordan 1 Low 'Chicago' on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251025T140000Z
+DTEND:20251025T150000Z
+SUMMARY:Raffle Opens – Air Jordan 1 Low 'Chicago' (Slam Jam)
+DESCRIPTION:Raffle opens for Air Jordan 1 Low 'Chicago' on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:Raffle Closes – Air Jordan 1 Low 'Chicago' (Slam Jam)
+DESCRIPTION:Raffle closes for Air Jordan 1 Low 'Chicago' on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251025T140000Z
+DTEND:20251025T150000Z
+SUMMARY:Raffle Opens – Air Jordan 1 Low 'Chicago' (Offspring)
+DESCRIPTION:Raffle opens for Air Jordan 1 Low 'Chicago' on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:Raffle Closes – Air Jordan 1 Low 'Chicago' (Offspring)
+DESCRIPTION:Raffle closes for Air Jordan 1 Low 'Chicago' on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251025T140000Z
+DTEND:20251025T150000Z
+SUMMARY:Raffle Opens – Air Jordan 1 Low 'Chicago' (Boutiques)
+DESCRIPTION:Raffle opens for Air Jordan 1 Low 'Chicago' on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_1_Low_'Chicago'_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251030T140000Z
+DTEND:20251030T150000Z
+SUMMARY:Raffle Closes – Air Jordan 1 Low 'Chicago' (Boutiques)
+DESCRIPTION:Raffle closes for Air Jordan 1 Low 'Chicago' on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250815T150000Z
+DTEND:20250815T160000Z
+SUMMARY:Release – Nike Dunk Low 'Red Panda'
+DESCRIPTION:Retail: $115\nResale est.: $180–$250\nWhere: Nike, selected retailers\nNotes: Month placeholder.
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250808T150000Z
+DTEND:20250808T160000Z
+SUMMARY:Raffle Opens – Nike Dunk Low 'Red Panda' (SNKRS)
+DESCRIPTION:Raffle opens for Nike Dunk Low 'Red Panda' on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250813T150000Z
+DTEND:20250813T160000Z
+SUMMARY:Raffle Closes – Nike Dunk Low 'Red Panda' (SNKRS)
+DESCRIPTION:Raffle closes for Nike Dunk Low 'Red Panda' on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250808T150000Z
+DTEND:20250808T160000Z
+SUMMARY:Raffle Opens – Nike Dunk Low 'Red Panda' (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Nike Dunk Low 'Red Panda' on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250813T150000Z
+DTEND:20250813T160000Z
+SUMMARY:Raffle Closes – Nike Dunk Low 'Red Panda' (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Nike Dunk Low 'Red Panda' on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250808T150000Z
+DTEND:20250808T160000Z
+SUMMARY:Raffle Opens – Nike Dunk Low 'Red Panda' (END.)
+DESCRIPTION:Raffle opens for Nike Dunk Low 'Red Panda' on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250813T150000Z
+DTEND:20250813T160000Z
+SUMMARY:Raffle Closes – Nike Dunk Low 'Red Panda' (END.)
+DESCRIPTION:Raffle closes for Nike Dunk Low 'Red Panda' on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250808T150000Z
+DTEND:20250808T160000Z
+SUMMARY:Raffle Opens – Nike Dunk Low 'Red Panda' (SNS)
+DESCRIPTION:Raffle opens for Nike Dunk Low 'Red Panda' on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250813T150000Z
+DTEND:20250813T160000Z
+SUMMARY:Raffle Closes – Nike Dunk Low 'Red Panda' (SNS)
+DESCRIPTION:Raffle closes for Nike Dunk Low 'Red Panda' on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250808T150000Z
+DTEND:20250808T160000Z
+SUMMARY:Raffle Opens – Nike Dunk Low 'Red Panda' (Footpatrol)
+DESCRIPTION:Raffle opens for Nike Dunk Low 'Red Panda' on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250813T150000Z
+DTEND:20250813T160000Z
+SUMMARY:Raffle Closes – Nike Dunk Low 'Red Panda' (Footpatrol)
+DESCRIPTION:Raffle closes for Nike Dunk Low 'Red Panda' on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250808T150000Z
+DTEND:20250808T160000Z
+SUMMARY:Raffle Opens – Nike Dunk Low 'Red Panda' (Slam Jam)
+DESCRIPTION:Raffle opens for Nike Dunk Low 'Red Panda' on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250813T150000Z
+DTEND:20250813T160000Z
+SUMMARY:Raffle Closes – Nike Dunk Low 'Red Panda' (Slam Jam)
+DESCRIPTION:Raffle closes for Nike Dunk Low 'Red Panda' on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250808T150000Z
+DTEND:20250808T160000Z
+SUMMARY:Raffle Opens – Nike Dunk Low 'Red Panda' (Offspring)
+DESCRIPTION:Raffle opens for Nike Dunk Low 'Red Panda' on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250813T150000Z
+DTEND:20250813T160000Z
+SUMMARY:Raffle Closes – Nike Dunk Low 'Red Panda' (Offspring)
+DESCRIPTION:Raffle closes for Nike Dunk Low 'Red Panda' on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250808T150000Z
+DTEND:20250808T160000Z
+SUMMARY:Raffle Opens – Nike Dunk Low 'Red Panda' (Boutiques)
+DESCRIPTION:Raffle opens for Nike Dunk Low 'Red Panda' on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_Dunk_Low_'Red_Panda'_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250813T150000Z
+DTEND:20250813T160000Z
+SUMMARY:Raffle Closes – Nike Dunk Low 'Red Panda' (Boutiques)
+DESCRIPTION:Raffle closes for Nike Dunk Low 'Red Panda' on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250906T150000Z
+DTEND:20250906T160000Z
+SUMMARY:Release – Air Jordan 4 'Cave Stone'
+DESCRIPTION:Retail: $210\nResale est.: $280–$400\nWhere: Nike SNKRS, retailers
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Opens – Air Jordan 4 'Cave Stone' (SNKRS)
+DESCRIPTION:Raffle opens for Air Jordan 4 'Cave Stone' on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250904T150000Z
+DTEND:20250904T160000Z
+SUMMARY:Raffle Closes – Air Jordan 4 'Cave Stone' (SNKRS)
+DESCRIPTION:Raffle closes for Air Jordan 4 'Cave Stone' on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Opens – Air Jordan 4 'Cave Stone' (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Air Jordan 4 'Cave Stone' on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250904T150000Z
+DTEND:20250904T160000Z
+SUMMARY:Raffle Closes – Air Jordan 4 'Cave Stone' (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Air Jordan 4 'Cave Stone' on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Opens – Air Jordan 4 'Cave Stone' (END.)
+DESCRIPTION:Raffle opens for Air Jordan 4 'Cave Stone' on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250904T150000Z
+DTEND:20250904T160000Z
+SUMMARY:Raffle Closes – Air Jordan 4 'Cave Stone' (END.)
+DESCRIPTION:Raffle closes for Air Jordan 4 'Cave Stone' on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Opens – Air Jordan 4 'Cave Stone' (SNS)
+DESCRIPTION:Raffle opens for Air Jordan 4 'Cave Stone' on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250904T150000Z
+DTEND:20250904T160000Z
+SUMMARY:Raffle Closes – Air Jordan 4 'Cave Stone' (SNS)
+DESCRIPTION:Raffle closes for Air Jordan 4 'Cave Stone' on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Opens – Air Jordan 4 'Cave Stone' (Footpatrol)
+DESCRIPTION:Raffle opens for Air Jordan 4 'Cave Stone' on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250904T150000Z
+DTEND:20250904T160000Z
+SUMMARY:Raffle Closes – Air Jordan 4 'Cave Stone' (Footpatrol)
+DESCRIPTION:Raffle closes for Air Jordan 4 'Cave Stone' on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Opens – Air Jordan 4 'Cave Stone' (Slam Jam)
+DESCRIPTION:Raffle opens for Air Jordan 4 'Cave Stone' on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250904T150000Z
+DTEND:20250904T160000Z
+SUMMARY:Raffle Closes – Air Jordan 4 'Cave Stone' (Slam Jam)
+DESCRIPTION:Raffle closes for Air Jordan 4 'Cave Stone' on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Opens – Air Jordan 4 'Cave Stone' (Offspring)
+DESCRIPTION:Raffle opens for Air Jordan 4 'Cave Stone' on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250904T150000Z
+DTEND:20250904T160000Z
+SUMMARY:Raffle Closes – Air Jordan 4 'Cave Stone' (Offspring)
+DESCRIPTION:Raffle closes for Air Jordan 4 'Cave Stone' on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250830T150000Z
+DTEND:20250830T160000Z
+SUMMARY:Raffle Opens – Air Jordan 4 'Cave Stone' (Boutiques)
+DESCRIPTION:Raffle opens for Air Jordan 4 'Cave Stone' on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Air_Jordan_4_'Cave_Stone'_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250904T150000Z
+DTEND:20250904T160000Z
+SUMMARY:Raffle Closes – Air Jordan 4 'Cave Stone' (Boutiques)
+DESCRIPTION:Raffle closes for Air Jordan 4 'Cave Stone' on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250920T150000Z
+DTEND:20250920T160000Z
+SUMMARY:Release – Travis Scott x Fragment x AJ1 Low OG
+DESCRIPTION:Retail: $150\nResale est.: $700+\nWhere: Nike SNKRS, boutiques\nNotes: Rumored.
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250913T150000Z
+DTEND:20250913T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Fragment x AJ1 Low OG (SNKRS)
+DESCRIPTION:Raffle opens for Travis Scott x Fragment x AJ1 Low OG on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250918T150000Z
+DTEND:20250918T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Fragment x AJ1 Low OG (SNKRS)
+DESCRIPTION:Raffle closes for Travis Scott x Fragment x AJ1 Low OG on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250913T150000Z
+DTEND:20250913T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Fragment x AJ1 Low OG (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Travis Scott x Fragment x AJ1 Low OG on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250918T150000Z
+DTEND:20250918T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Fragment x AJ1 Low OG (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Travis Scott x Fragment x AJ1 Low OG on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250913T150000Z
+DTEND:20250913T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Fragment x AJ1 Low OG (END.)
+DESCRIPTION:Raffle opens for Travis Scott x Fragment x AJ1 Low OG on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250918T150000Z
+DTEND:20250918T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Fragment x AJ1 Low OG (END.)
+DESCRIPTION:Raffle closes for Travis Scott x Fragment x AJ1 Low OG on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250913T150000Z
+DTEND:20250913T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Fragment x AJ1 Low OG (SNS)
+DESCRIPTION:Raffle opens for Travis Scott x Fragment x AJ1 Low OG on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250918T150000Z
+DTEND:20250918T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Fragment x AJ1 Low OG (SNS)
+DESCRIPTION:Raffle closes for Travis Scott x Fragment x AJ1 Low OG on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250913T150000Z
+DTEND:20250913T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Fragment x AJ1 Low OG (Footpatrol)
+DESCRIPTION:Raffle opens for Travis Scott x Fragment x AJ1 Low OG on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250918T150000Z
+DTEND:20250918T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Fragment x AJ1 Low OG (Footpatrol)
+DESCRIPTION:Raffle closes for Travis Scott x Fragment x AJ1 Low OG on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250913T150000Z
+DTEND:20250913T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Fragment x AJ1 Low OG (Slam Jam)
+DESCRIPTION:Raffle opens for Travis Scott x Fragment x AJ1 Low OG on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250918T150000Z
+DTEND:20250918T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Fragment x AJ1 Low OG (Slam Jam)
+DESCRIPTION:Raffle closes for Travis Scott x Fragment x AJ1 Low OG on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250913T150000Z
+DTEND:20250913T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Fragment x AJ1 Low OG (Offspring)
+DESCRIPTION:Raffle opens for Travis Scott x Fragment x AJ1 Low OG on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250918T150000Z
+DTEND:20250918T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Fragment x AJ1 Low OG (Offspring)
+DESCRIPTION:Raffle closes for Travis Scott x Fragment x AJ1 Low OG on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250913T150000Z
+DTEND:20250913T160000Z
+SUMMARY:Raffle Opens – Travis Scott x Fragment x AJ1 Low OG (Boutiques)
+DESCRIPTION:Raffle opens for Travis Scott x Fragment x AJ1 Low OG on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Travis_Scott_x_Fragment_x_AJ1_Low_OG_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250918T150000Z
+DTEND:20250918T160000Z
+SUMMARY:Raffle Closes – Travis Scott x Fragment x AJ1 Low OG (Boutiques)
+DESCRIPTION:Raffle closes for Travis Scott x Fragment x AJ1 Low OG on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251201T160000Z
+DTEND:20251201T170000Z
+SUMMARY:Release – Yeezy Boost 350 V3
+DESCRIPTION:Retail: $230\nResale est.: TBD\nWhere: Adidas Confirmed\nNotes: Rumored; placeholder date.
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251124T160000Z
+DTEND:20251124T170000Z
+SUMMARY:Raffle Opens – Yeezy Boost 350 V3 (SNKRS)
+DESCRIPTION:Raffle opens for Yeezy Boost 350 V3 on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251129T160000Z
+DTEND:20251129T170000Z
+SUMMARY:Raffle Closes – Yeezy Boost 350 V3 (SNKRS)
+DESCRIPTION:Raffle closes for Yeezy Boost 350 V3 on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251124T160000Z
+DTEND:20251124T170000Z
+SUMMARY:Raffle Opens – Yeezy Boost 350 V3 (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Yeezy Boost 350 V3 on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251129T160000Z
+DTEND:20251129T170000Z
+SUMMARY:Raffle Closes – Yeezy Boost 350 V3 (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Yeezy Boost 350 V3 on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251124T160000Z
+DTEND:20251124T170000Z
+SUMMARY:Raffle Opens – Yeezy Boost 350 V3 (END.)
+DESCRIPTION:Raffle opens for Yeezy Boost 350 V3 on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251129T160000Z
+DTEND:20251129T170000Z
+SUMMARY:Raffle Closes – Yeezy Boost 350 V3 (END.)
+DESCRIPTION:Raffle closes for Yeezy Boost 350 V3 on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251124T160000Z
+DTEND:20251124T170000Z
+SUMMARY:Raffle Opens – Yeezy Boost 350 V3 (SNS)
+DESCRIPTION:Raffle opens for Yeezy Boost 350 V3 on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251129T160000Z
+DTEND:20251129T170000Z
+SUMMARY:Raffle Closes – Yeezy Boost 350 V3 (SNS)
+DESCRIPTION:Raffle closes for Yeezy Boost 350 V3 on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251124T160000Z
+DTEND:20251124T170000Z
+SUMMARY:Raffle Opens – Yeezy Boost 350 V3 (Footpatrol)
+DESCRIPTION:Raffle opens for Yeezy Boost 350 V3 on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251129T160000Z
+DTEND:20251129T170000Z
+SUMMARY:Raffle Closes – Yeezy Boost 350 V3 (Footpatrol)
+DESCRIPTION:Raffle closes for Yeezy Boost 350 V3 on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251124T160000Z
+DTEND:20251124T170000Z
+SUMMARY:Raffle Opens – Yeezy Boost 350 V3 (Slam Jam)
+DESCRIPTION:Raffle opens for Yeezy Boost 350 V3 on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251129T160000Z
+DTEND:20251129T170000Z
+SUMMARY:Raffle Closes – Yeezy Boost 350 V3 (Slam Jam)
+DESCRIPTION:Raffle closes for Yeezy Boost 350 V3 on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251124T160000Z
+DTEND:20251124T170000Z
+SUMMARY:Raffle Opens – Yeezy Boost 350 V3 (Offspring)
+DESCRIPTION:Raffle opens for Yeezy Boost 350 V3 on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251129T160000Z
+DTEND:20251129T170000Z
+SUMMARY:Raffle Closes – Yeezy Boost 350 V3 (Offspring)
+DESCRIPTION:Raffle closes for Yeezy Boost 350 V3 on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251124T160000Z
+DTEND:20251124T170000Z
+SUMMARY:Raffle Opens – Yeezy Boost 350 V3 (Boutiques)
+DESCRIPTION:Raffle opens for Yeezy Boost 350 V3 on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Yeezy_Boost_350_V3_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251129T160000Z
+DTEND:20251129T170000Z
+SUMMARY:Raffle Closes – Yeezy Boost 350 V3 (Boutiques)
+DESCRIPTION:Raffle closes for Yeezy Boost 350 V3 on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_release@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20251001T150000Z
+DTEND:20251001T160000Z
+SUMMARY:Release – Nike SB Dunk (Special Edition)
+DESCRIPTION:Retail: $120\nResale est.: $200–$400\nWhere: Skate shops, Nike SB\nNotes: Monthly SE placeholder.
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Release in 24h
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Release in 1h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_open_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250924T150000Z
+DTEND:20250924T160000Z
+SUMMARY:Raffle Opens – Nike SB Dunk (Special Edition) (SNKRS)
+DESCRIPTION:Raffle opens for Nike SB Dunk (Special Edition) on SNKRS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_close_SNKRS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250929T150000Z
+DTEND:20250929T160000Z
+SUMMARY:Raffle Closes – Nike SB Dunk (Special Edition) (SNKRS)
+DESCRIPTION:Raffle closes for Nike SB Dunk (Special Edition) on SNKRS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_open_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250924T150000Z
+DTEND:20250924T160000Z
+SUMMARY:Raffle Opens – Nike SB Dunk (Special Edition) (Adidas Confirmed)
+DESCRIPTION:Raffle opens for Nike SB Dunk (Special Edition) on Adidas Confirmed. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_close_AdidasConfirmed@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250929T150000Z
+DTEND:20250929T160000Z
+SUMMARY:Raffle Closes – Nike SB Dunk (Special Edition) (Adidas Confirmed)
+DESCRIPTION:Raffle closes for Nike SB Dunk (Special Edition) on Adidas Confirmed. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_open_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250924T150000Z
+DTEND:20250924T160000Z
+SUMMARY:Raffle Opens – Nike SB Dunk (Special Edition) (END.)
+DESCRIPTION:Raffle opens for Nike SB Dunk (Special Edition) on END.. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_close_END.@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250929T150000Z
+DTEND:20250929T160000Z
+SUMMARY:Raffle Closes – Nike SB Dunk (Special Edition) (END.)
+DESCRIPTION:Raffle closes for Nike SB Dunk (Special Edition) on END.. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_open_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250924T150000Z
+DTEND:20250924T160000Z
+SUMMARY:Raffle Opens – Nike SB Dunk (Special Edition) (SNS)
+DESCRIPTION:Raffle opens for Nike SB Dunk (Special Edition) on SNS. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_close_SNS@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250929T150000Z
+DTEND:20250929T160000Z
+SUMMARY:Raffle Closes – Nike SB Dunk (Special Edition) (SNS)
+DESCRIPTION:Raffle closes for Nike SB Dunk (Special Edition) on SNS. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_open_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250924T150000Z
+DTEND:20250924T160000Z
+SUMMARY:Raffle Opens – Nike SB Dunk (Special Edition) (Footpatrol)
+DESCRIPTION:Raffle opens for Nike SB Dunk (Special Edition) on Footpatrol. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_close_Footpatrol@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250929T150000Z
+DTEND:20250929T160000Z
+SUMMARY:Raffle Closes – Nike SB Dunk (Special Edition) (Footpatrol)
+DESCRIPTION:Raffle closes for Nike SB Dunk (Special Edition) on Footpatrol. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_open_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250924T150000Z
+DTEND:20250924T160000Z
+SUMMARY:Raffle Opens – Nike SB Dunk (Special Edition) (Slam Jam)
+DESCRIPTION:Raffle opens for Nike SB Dunk (Special Edition) on Slam Jam. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_close_SlamJam@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250929T150000Z
+DTEND:20250929T160000Z
+SUMMARY:Raffle Closes – Nike SB Dunk (Special Edition) (Slam Jam)
+DESCRIPTION:Raffle closes for Nike SB Dunk (Special Edition) on Slam Jam. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_open_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250924T150000Z
+DTEND:20250924T160000Z
+SUMMARY:Raffle Opens – Nike SB Dunk (Special Edition) (Offspring)
+DESCRIPTION:Raffle opens for Nike SB Dunk (Special Edition) on Offspring. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_close_Offspring@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250929T150000Z
+DTEND:20250929T160000Z
+SUMMARY:Raffle Closes – Nike SB Dunk (Special Edition) (Offspring)
+DESCRIPTION:Raffle closes for Nike SB Dunk (Special Edition) on Offspring. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_open_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250924T150000Z
+DTEND:20250924T160000Z
+SUMMARY:Raffle Opens – Nike SB Dunk (Special Edition) (Boutiques)
+DESCRIPTION:Raffle opens for Nike SB Dunk (Special Edition) on Boutiques. Link TBD/see platform app.
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Raffle opening soon
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:Nike_SB_Dunk_(Special_Edition)_raffle_close_Boutiques@sneakerfeed
+DTSTAMP:20250902T033914Z
+DTSTART:20250929T150000Z
+DTEND:20250929T160000Z
+SUMMARY:Raffle Closes – Nike SB Dunk (Special Edition) (Boutiques)
+DESCRIPTION:Raffle closes for Nike SB Dunk (Special Edition) on Boutiques. Enter before deadline.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Raffle closing soon
+END:VALARM
+END:VEVENT
+END:VCALENDAR
